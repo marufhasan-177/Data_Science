@@ -1,5 +1,5 @@
 import pandas as pd, numpy as np, re
-d=pd.read_csv("/mnt/user-data/uploads/final.csv")
+d=pd.read_csv("D:\Data_Science\analysis_package\analysis_package\data\final.csv")
 L=[("Raw rows in final.csv",len(d))]
 d["text"]=(d.title.fillna("")+" | "+d.cause_of_accident.fillna("")+" | "+d.vehicle_type.fillna("")).str.lower()
 d["tt"]=(d.title.fillna("")+" | "+d.cause_of_accident.fillna("")).str.lower()
