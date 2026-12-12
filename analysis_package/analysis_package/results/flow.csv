@@ -1,0 +1,11 @@
+step,n
+Raw rows in final.csv,2867
+"Road-crash event filter (keywords; exclusions for non-road, opinion, legal and traffic-jam items)",2072
+"Removed policy, opinion and legal items (second keyword list)",2043
+Removed multi-event aggregate reports (several crashes in one report),1955
+Kept reports with at least one death or injury,1945
+Removed repeated article URLs,1584
+"Removed same date, district, deaths, injured and vehicle type",1482
+Removed same title on same day,1464
+  of which district missing in file,35
+  of which district recovered from title/cause text,8
